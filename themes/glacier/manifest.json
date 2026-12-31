@@ -1,0 +1,65 @@
+{
+  "manifest_version": 3,
+  "name": "Start Hub · 冰川海盐",
+  "version": "1.1.0",
+  "theme": {
+    "images": {
+      "theme_frame": "images/frame.png",
+      "theme_frame_inactive": "images/frame.png",
+      "theme_toolbar": "images/toolbar.png",
+      "theme_tab_background": "images/frame.png"
+    },
+    "colors": {
+      "frame": [
+        224,
+        242,
+        254
+      ],
+      "frame_inactive": [
+        224,
+        242,
+        254
+      ],
+      "toolbar": [
+        250,
+        248,
+        255
+      ],
+      "tab_text": [
+        15,
+        37,
+        55
+      ],
+      "tab_background_text": [
+        65,
+        81,
+        94
+      ],
+      "bookmark_text": [
+        15,
+        37,
+        55
+      ],
+      "ntp_background": [
+        248,
+        246,
+        255
+      ],
+      "ntp_text": [
+        15,
+        37,
+        55
+      ],
+      "omnibox_background": [
+        255,
+        255,
+        255
+      ],
+      "omnibox_text": [
+        15,
+        37,
+        55
+      ]
+    }
+  }
+}

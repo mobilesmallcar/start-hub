@@ -1,0 +1,65 @@
+{
+  "manifest_version": 3,
+  "name": "Start Hub · 丁香晚霞",
+  "version": "1.1.0",
+  "theme": {
+    "images": {
+      "theme_frame": "images/frame.png",
+      "theme_frame_inactive": "images/frame.png",
+      "theme_toolbar": "images/toolbar.png",
+      "theme_tab_background": "images/frame.png"
+    },
+    "colors": {
+      "frame": [
+        234,
+        226,
+        254
+      ],
+      "frame_inactive": [
+        234,
+        226,
+        254
+      ],
+      "toolbar": [
+        250,
+        248,
+        255
+      ],
+      "tab_text": [
+        36,
+        24,
+        56
+      ],
+      "tab_background_text": [
+        80,
+        72,
+        95
+      ],
+      "bookmark_text": [
+        36,
+        24,
+        56
+      ],
+      "ntp_background": [
+        248,
+        246,
+        255
+      ],
+      "ntp_text": [
+        36,
+        24,
+        56
+      ],
+      "omnibox_background": [
+        255,
+        255,
+        255
+      ],
+      "omnibox_text": [
+        36,
+        24,
+        56
+      ]
+    }
+  }
+}

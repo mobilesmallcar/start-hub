@@ -1,0 +1,65 @@
+{
+  "manifest_version": 3,
+  "name": "Start Hub · 浅樱晴空",
+  "version": "1.1.0",
+  "theme": {
+    "images": {
+      "theme_frame": "images/frame.png",
+      "theme_frame_inactive": "images/frame.png",
+      "theme_toolbar": "images/toolbar.png",
+      "theme_tab_background": "images/frame.png"
+    },
+    "colors": {
+      "frame": [
+        235,
+        230,
+        250
+      ],
+      "frame_inactive": [
+        235,
+        230,
+        250
+      ],
+      "toolbar": [
+        250,
+        248,
+        255
+      ],
+      "tab_text": [
+        30,
+        27,
+        51
+      ],
+      "tab_background_text": [
+        76,
+        74,
+        91
+      ],
+      "bookmark_text": [
+        30,
+        27,
+        51
+      ],
+      "ntp_background": [
+        248,
+        246,
+        255
+      ],
+      "ntp_text": [
+        30,
+        27,
+        51
+      ],
+      "omnibox_background": [
+        255,
+        255,
+        255
+      ],
+      "omnibox_text": [
+        30,
+        27,
+        51
+      ]
+    }
+  }
+}
