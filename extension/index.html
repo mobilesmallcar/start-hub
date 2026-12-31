@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="blossom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#e4e8fc" id="meta-theme-color" />
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/icon32.png" />
+  <title>New Tab · Start Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="aurora-layer" aria-hidden="true"></div>
+
+  <div class="stage">
+    <header class="topbar">
+      <div id="ambientDate" class="ambient-date">--</div>
+      <div class="top-right">
+        <div class="theme-capsule" aria-label="切换渐变主题">
+          <span id="themeName" class="theme-label">浅樱晴空</span>
+          <button type="button" class="swatch active" data-theme="blossom" title="浅樱晴空"></button>
+          <button type="button" class="swatch" data-theme="glacier" title="冰川海盐"></button>
+          <button type="button" class="swatch" data-theme="peach" title="蜜桃晨雾"></button>
+          <button type="button" class="swatch" data-theme="mint" title="薄荷青柠"></button>
+          <button type="button" class="swatch" data-theme="lilac" title="丁香晚霞"></button>
+          <button type="button" class="swatch" data-theme="champagne" title="香槟奶杏"></button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="clock-wrap">
+        <div id="clock" class="clock">00:00</div>
+      </div>
+      <div id="greetLine" class="greet-line">保持专注，慢慢来</div>
+
+      <form id="searchForm" class="spotlight">
+        <div class="engine-picker" id="enginePicker">
+          <button type="button" id="engineTrigger" class="engine-trigger" aria-haspopup="listbox" aria-expanded="false">
+            <span id="engineIcon" class="engine-dot"></span>
+            <span id="engineLabel">Bing</span>
+            <svg class="engine-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5L8 10l3.5-3.5"/></svg>
+          </button>
+          <div id="engineMenu" class="engine-menu" role="listbox" aria-label="选择搜索引擎"></div>
+        </div>
+        <input id="searchInput" type="text" placeholder="搜索网页，或按 / 筛选书签" autocomplete="off" />
+        <button type="submit" class="search-submit">搜索</button>
+      </form>
+    </section>
+
+    <div class="dock-wrap">
+      <nav id="dock" class="dock" aria-label="常用网页"></nav>
+    </div>
+
+    <main class="canvas">
+      <div class="canvas-bar">
+        <div id="tabs" class="tabs" role="tablist"></div>
+        <div class="tools">
+          <input id="filter" class="filter" type="search" placeholder="筛选书签 (/)" autocomplete="off" />
+          <button type="button" id="archiveBtn" class="archive-btn hidden" title="切换显示归档目录">归档</button>
+        </div>
+      </div>
+      <div id="bmRoot"></div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

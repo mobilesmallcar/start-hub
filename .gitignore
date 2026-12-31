@@ -1,0 +1,20 @@
+# Chrome / Edge auto-generated caches
+Cached Theme.pak
+*.pak
+*.crx
+*.pem
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local personal backups (never commit)
+backups/
+*.bak
